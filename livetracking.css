@@ -1,0 +1,14 @@
+.live-tracking-card {
+  background: white;
+  color: black;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  margin-top: 20px;
+}
+
+.live-tracking-card p,
+.live-tracking-card strong,
+.live-tracking-card h2 {
+  color: black;
+}
